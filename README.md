@@ -1,1 +1,4 @@
-# requirements.txt
+Flask
+Flask-SQLAlchemy
+requests
+gunicorn
